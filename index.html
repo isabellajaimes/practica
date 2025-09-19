@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título de la página</title>
+    <!-- Aquí puedes enlazar hojas de estilo o scripts -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h2>descarga del archivo</h2>
+    <p>Haz clic en el siguiente enlace para descargar el archivo</p>
+<a href="archivo.docx"download>da click descargar archivo</a> 
+<script>
+    var password = prompt("Ingrese la contraseña:");
+
+    if (password === null || password === "") {
+        alert("Operación no aceptada");
+    } else if (password === "50401312") {
+        alert("Acceso permitido");
+        // Aquí podrías redirigir a una página segura si quieres
+        // window.location.href = "https://www.ejemplo.com/inicio.html";
+    } else {
+        alert("Acceso no aceptado");
+        window.location.href = "https://www.ejemplo.com/acceso-denegado.html";
+    }
+</script> 
+    <header>
+        <h1>Encabezado principal</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sección 1</h2>
+            <p>Aquí va el contenido principal de la página.</p>
+        </section>
+
+        <article>
+            <h2>Artículo</h2>
+            <p>Un bloque independiente de información.</p>
+        </article>
+    </main>
+
+    <aside>
+        <h3>Información adicional</h3>
+        <p>Este espacio se usa para datos extra, anuncios, enlaces, etc.</p>
+    </aside>
+
+    <footer>
+        <p>&copy; 2025 Mi sitio web</p>
+    </footer>
+</body>
+</html>
